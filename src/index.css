@@ -1,0 +1,38 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Outfit:wght@100..900&family=JetBrains+Mono:wght@100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Outfit", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-alchemy-bronze: #8e6d45;
+  --color-alchemy-copper: #b87333;
+  --color-alchemy-sandalwood: #5d4037;
+  --color-alchemy-sage: #5f7161;
+  --color-alchemy-cream: #f9f7f2;
+  --color-alchemy-gold: #c5a059;
+}
+
+@layer base {
+  body {
+    @apply bg-alchemy-cream text-alchemy-sandalwood font-sans selection:bg-alchemy-bronze/30;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.wave-pattern {
+  background-image: radial-gradient(circle at 2px 2px, rgba(142, 109, 69, 0.1) 1px, transparent 0);
+  background-size: 40px 40px;
+}
+
+.glass-morphism {
+  @apply bg-white/60 backdrop-blur-md border border-white/30;
+}
+
+.zen-gradient {
+  background: linear-gradient(to bottom, transparent, rgba(95, 113, 97, 0.05), transparent);
+}
